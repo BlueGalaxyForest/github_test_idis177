@@ -1,0 +1,22 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+### IDE ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+*.swp
+
+### Build ###
+build/
+out/
+classes/
+*.class
+*.jar
+*.war
+*.log
+
+### Tool index ###
+.search_index/
